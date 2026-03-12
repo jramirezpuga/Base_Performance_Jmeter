@@ -1,0 +1,6 @@
+__pycache__/
+venv/
+.env
+test.db
+test_audit.db
+.DS_Store
